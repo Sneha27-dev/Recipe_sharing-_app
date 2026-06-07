@@ -6,7 +6,6 @@ A full-stack recipe sharing app built with the MERN Stack.
 - **Frontend:** React.js
 - **Backend:** Node.js, Express.js
 - **Database:** MongoDB Atlas
-- **Auth:** JWT, bcrypt
 
 ## Features
 - 🔐 Register & Login
