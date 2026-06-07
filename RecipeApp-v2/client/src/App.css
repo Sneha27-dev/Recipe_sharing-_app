@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f9f5f0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+    Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  margin: 0;
+  width: 100%;
+  height: 65px;
+  background-color: #e44d26;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.navbar a:hover {
+  background: rgba(255,255,255,0.2);
+  border-bottom: none;
+}
+
+.navbar button {
+  background: white;
+  color: #e44d26;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* AUTH */
+.auth {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 85vh;
+  background-color: #f9f5f0;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  width: 340px;
+}
+
+.auth-container h2 {
+  text-align: center;
+  color: #e44d26;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #333;
+  font-size: 14px;
+}
+
+input, textarea {
+  padding: 10px 12px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.2s;
+  width: 100%;
+}
+
+input:focus, textarea:focus {
+  border-color: #e44d26;
+}
+
+button[type="submit"] {
+  background: #e44d26;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: #c73e1d;
+}
+
+/* HOME & RECIPE CARDS */
+h1 {
+  text-align: center;
+  color: #e44d26;
+  margin: 30px 0 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 20px;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* override nested ul for ingredients */
+li ul {
+  display: block;
+  padding-left: 20px;
+  margin: 8px 0;
+  gap: 0;
+}
+
+li ul li {
+  border: none;
+  padding: 2px 0;
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+}
+
+li {
+  background: white;
+  border: none;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+
+li:hover {
+  transform: translateY(-3px);
+}
+
+li > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+h2 {
+  margin: 0 0 10px 0;
+  color: #222;
+  font-size: 20px;
+}
+
+img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 12px 0;
+}
+
+p {
+  color: #555;
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+/* Save button */
+li > div > button {
+  background: #e44d26;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+li > div > button:disabled {
+  background: #4caf50;
+  cursor: default;
+}
+
+/* CREATE RECIPE */
+.create-recipe {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px 20px;
+}
+
+.create-recipe h2 {
+  color: #e44d26;
+  font-size: 26px;
+  margin-bottom: 20px;
+}
+
+.create-recipe form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  gap: 6px;
+}
+
+.create-recipe form button[type="button"] {
+  background: #f0f0f0;
+  color: #333;
+  border: 1px dashed #aaa;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.create-recipe form button[type="button"]:hover {
+  background: #e0e0e0;
+}
